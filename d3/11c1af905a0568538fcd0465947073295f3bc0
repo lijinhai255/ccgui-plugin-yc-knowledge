@@ -1,0 +1,39 @@
+README.md
+  s_342657cfaa1128::t_bd57e5b781fc88 1-25
+tests/knowledge.test.js
+  s_342657cfaa1128::t_3c82f9a77fd10f 1-82
+build.js
+  s_342657cfaa1128::t_950e7f153cbd3d 1-12
+package.json
+  s_342657cfaa1128::t_1decd7eb934e8c 1-16
+scripts/export-knowledge.mjs
+  s_342657cfaa1128::t_58a442596e7fe9 1-13
+main.jsx
+  s_342657cfaa1128::t_4f784e4f334b18 1-252
+.gitignore
+  s_342657cfaa1128::t_5c1d63f39efac9 1-2
+manifest.json
+  s_342657cfaa1128::t_fbb4ade0753b27 1-21
+LICENSE
+  s_342657cfaa1128::t_faf0f85f17f3a5 1-21
+.github/workflows/release.yml
+  s_342657cfaa1128::t_9e4e2f5233f51b 1-24
+styles.css
+  s_342657cfaa1128::t_b8b4756d498be1 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d311c1af905a0568538fcd0465947073295f3bc0",
+  "prompts": {},
+  "sessions": {
+    "s_342657cfaa1128": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28c45-6acb-7461-8d80-631a768118a2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "lijinhai255 <47961590+lijinhai255@users.noreply.github.com>"
+    }
+  }
+}
