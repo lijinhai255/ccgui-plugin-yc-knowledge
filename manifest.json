@@ -1,0 +1,21 @@
+{
+  "id": "yc-knowledge-community",
+  "name": "知识库",
+  "description": "按项目管理 Markdown 笔记、待办和计划，搜索文件并按会话选择模型上下文。",
+  "version": "0.1.0",
+  "tier": "js",
+  "sdkVersion": "^0.3.29",
+  "minAppVersion": "1.3.1",
+  "repo": "lijinhai255/ccgui-plugin-yc-knowledge",
+  "author": "lijinhai255",
+  "permissions": [
+    "ui:panel-tab",
+    "ui:composer-status",
+    "plugin.storage",
+    "storage",
+    "workspace.metadata.read",
+    "events",
+    "prompt.contribute.internal",
+    "composer:draft"
+  ]
+}

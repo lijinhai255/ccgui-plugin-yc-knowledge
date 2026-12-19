@@ -1,0 +1,18 @@
+.yk { padding: 12px; font: inherit; overflow: auto; height: 100%; box-sizing: border-box; --yk-line: color-mix(in srgb,currentColor 15%,transparent); }
+.yk header,.yk nav { display:flex; align-items:center; gap:4px; flex-wrap:wrap; }
+.yk header { justify-content:space-between; font-size:15px; }
+.yk nav { border-bottom:1px solid var(--yk-line); padding-bottom:8px; }
+.yk small,.yk label { display:block; overflow-wrap:anywhere; margin:6px 0; }
+.yk small { opacity:.72; font-size:11px; line-height:1.6; }
+.yk fieldset { padding:0; border:0; min-width:0; margin:12px 0; }
+.yk button { padding:5px 8px; margin:2px; border:1px solid var(--yk-line); border-radius:7px; cursor:pointer; font-size:12px; }
+.yk button:hover, .yk button[aria-pressed=true] { background:color-mix(in srgb,#6684ff 16%,transparent); }
+.yk button.primary { color:white; background:#405dd4; }
+.yk button:disabled { opacity:.55; cursor:default; }
+.yk textarea,.yk input:not([type]) { display:block; box-sizing:border-box; width:100%; margin:10px 0; padding:9px; color:inherit; background:transparent; border:1px solid var(--yk-line); border-radius:8px; font:inherit; line-height:1.6; }
+.yk article { padding:10px; border:1px solid var(--yk-line); border-radius:10px; margin:10px 0; overflow-wrap:anywhere; }
+.yk pre,.yk p { white-space:pre-wrap; overflow-wrap:anywhere; font:inherit; line-height:1.6; margin:8px 0; }
+.yk pre { max-height:220px; overflow:auto; }
+.yk details { margin-top:18px; font-size:12px; }
+.yk summary { cursor:pointer; }
+.yk [role=alert] { border-left:3px solid #e59e38; padding-left:8px; }
